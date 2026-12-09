@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varudhini Reddy, MD, MBA | Portfolio</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --secondary: #0f766e;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #ffffff;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.15rem;
+      opacity: 0.9;
+      max-width: 700px;
+      margin: 0 auto 1.5rem auto;
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #ffffff;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 0.5rem 1.1rem;
+      border-radius: 6px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    .nav-links a:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .about-card {
+      background: var(--card-bg);
+      padding: 1.75rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-main);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .tag {
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.55rem 1rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: background-color 0.2s;
+    }
+
+    .btn:hover {
+      background-color: #1e40af;
+    }
+
+    .edu-list {
+      list-style: none;
+    }
+
+    .edu-list li {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .edu-list strong {
+      display: block;
+      color: var(--text-main);
+    }
+
+    .edu-list span {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Varudhini Reddy, MD, MBA</h1>
+    <p>Physician, Researcher &amp; Healthcare Strategist specializing in AI in Clinical Trials, Public Health Policy, and Data Analytics.</p>
+    <div class="nav-links">
+      <a href="https://posit.cloud" target="_blank" rel="noopener">Posit Connect Cloud</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://varudhinireddy.com" target="_blank" rel="noopener">Website</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-card">
+        <p>
+          With over 15 years of multidisciplinary research experience across clinical medicine, biology, healthcare management, and public health policy, I focus on leveraging data science and artificial intelligence to advance clinical trials and promote equitable healthcare transformation.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Data Science &amp; Analytics Portfolio</h2>
+      <div class="grid">
+
+        <!-- Project 1 -->
+        <div class="card">
+          <div>
+            <div class="tags">
+              <span class="tag">R</span>
+              <span class="tag">Shiny</span>
+              <span class="tag">Clinical Trials</span>
+            </div>
+            <h3>Clinical Trial Analytics Dashboard</h3>
+            <p>Interactive exploration of clinical trial enrollment demographics, endpoint outcomes, and predictive modeling indicators.</p>
+          </div>
+          <a href="https://posit.cloud" class="btn" target="_blank" rel="noopener">Launch App</a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="card">
+          <div>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Quarto</span>
+              <span class="tag">Public Health</span>
+            </div>
+            <h3>Healthcare Equity &amp; Access Study</h3>
+            <p>Statistical analysis and geospatial visualization examining regional healthcare disparities and policy intervention impacts.</p>
+          </div>
+          <a href="https://posit.cloud" class="btn" target="_blank" rel="noopener">View Report</a>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="card">
+          <div>
+            <div class="tags">
+              <span class="tag">R Markdown</span>
+              <span class="tag">Epidemiology</span>
+            </div>
+            <h3>Population Health Trends</h3>
+            <p>Longitudinal data modeling tracking disease prevalence, preventative care metrics, and healthcare resource allocation.</p>
+          </div>
+          <a href="https://posit.cloud" class="btn" target="_blank" rel="noopener">Explore Data</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="edu-list">
+        <li>
+          <strong>Master of Public Health (MPH)</strong>
+          <span>Johns Hopkins Bloomberg School of Public Health (Expected 2027)</span>
+        </li>
+        <li>
+          <strong>Master of Business Administration (MBA), Healthcare Management</strong>
+          <span>University of Delaware, Alfred Lerner College of Business &amp; Economics (2025)</span>
+        </li>
+        <li>
+          <strong>Doctor of Medicine (MD)</strong>
+          <span>Ross University School of Medicine</span>
+        </li>
+        <li>
+          <strong>Bachelor of Science (BS), Biology</strong>
+          <span>University of Delaware</span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Varudhini Reddy, MD, MBA. Hosted on Posit Connect Cloud.</p>
+  </footer>
+
+</body>
+</html>
